@@ -34,12 +34,14 @@ body {
 a {
   color: var(--accent);
   text-decoration: none;
-  transition: color 0.2s ease, font-size 0.2s ease;
+  transition: color 0.2s ease, font-size 0.2s ease, font-weight 0.2s ease;
 }
 a:hover {
   color: #0e3436;
-  font-size: 1.03em;
+  font-size: 1.025em;
+  font-weight: 500;
 }
+
 a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 hr { border: none; border-top: 1px solid var(--line); margin: 2.4rem 0; }
