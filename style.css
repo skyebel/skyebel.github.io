@@ -1,10 +1,10 @@
 :root {
-  --bg: #faf9f6;
+  --bg: #ffffff;
   --ink: #23262a;
   --ink-dim: #55595e;
   --muted: #8a8f94;
-  --line: #e2ded4;
-  --accent: #1f5f63;
+  --line: #e5e7eb;
+  --accent: #0b5394;
 
   --serif: "Newsreader", "Iowan Old Style", Georgia, serif;
   --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -38,7 +38,7 @@ a {
   transition: color 0.2s ease, font-size 0.2s ease, font-weight 0.2s ease;
 }
 a:hover {
-  color: #0e3436;
+  color: #073763;
   font-size: 1.02em;
   font-weight: 500;
 }
@@ -47,7 +47,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 hr { border: none; border-top: 1px solid var(--line); margin: 2.4rem 0; }
 
-/* ---------- masthead ---------- */
+/*  masthead  */
 
 .masthead { text-align: center; }
 
@@ -107,7 +107,7 @@ hr { border: none; border-top: 1px solid var(--line); margin: 2.4rem 0; }
 .page-nav { font-size: 0.92rem; margin: 0; }
 .page-nav a { text-decoration: none; }
 
-/* ---------- content ---------- */
+/*  content  */
 
 main h2 {
   font-family: var(--serif);
@@ -133,7 +133,7 @@ main p:last-child { margin-bottom: 0; }
 .quick-links li { margin-bottom: 0.7rem; color: var(--ink-dim); }
 .quick-links li:last-child { margin-bottom: 0; }
 
-/* ---------- timeline ---------- */
+/*  timeline  */
 
 .timeline {
   list-style: none;
@@ -150,7 +150,7 @@ main p:last-child { margin-bottom: 0; }
 .timeline li:last-child { border-bottom: none; padding-bottom: 0; }
 .timeline .date { color: var(--ink); font-weight: 600; }
 
-/* ---------- footer ---------- */
+/*  footer  */
 
 .site-footer {
   margin-top: 3.5rem;
@@ -159,7 +159,7 @@ main p:last-child { margin-bottom: 0; }
   font-size: 0.85rem;
 }
 
-/* ---------- responsive ---------- */
+/*  responsive  */
 
 @media (max-width: 480px) {
   .page { padding: 2.6rem 1.2rem 3.5rem; }
